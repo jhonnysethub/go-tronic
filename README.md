@@ -1,6 +1,6 @@
 <div align="center">
  
-# ⚽ Goltronic
+# ⚽ GoTronic
  
 ### Pinball para dois jogadores, com palhetas de verdade e placar eletrônico.
  
@@ -129,7 +129,7 @@ Projeto de sete estudantes do 1º período de Análise e Desenvolvimento de Sist
  
 | Nome | Contato |
 |---|---|
-| [Nome] | [e-mail] |
+| [Jhonny Emanoel] | [jesfn.tech@gmail.com] |
 | [Nome] | [e-mail] |
 | [Nome] | [e-mail] |
 | [Nome] | [e-mail] |
@@ -139,4 +139,3 @@ Projeto de sete estudantes do 1º período de Análise e Desenvolvimento de Sist
  
 ## 📄 Licença
  
-[Defina a licença antes de publicar. Se o projeto virar produto, considere manter o repositório privado.]
